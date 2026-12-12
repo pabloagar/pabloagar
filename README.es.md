@@ -2,76 +2,62 @@
 
 [English](README.md) · **Español**
 
-Soy médico general de zona en Arica, Chile. Diseño y desarrollo herramientas digitales a partir de problemas que encuentro en la práctica médica, la educación y la organización del trabajo en salud.
+Soy médico general de zona en Arica, Chile. Cuando un equipo sale a terreno, ¿cómo sabe cada profesional a quién visitar y qué quedó pendiente de la visita anterior? Preguntas como esta me llevan a diseñar herramientas para la atención primaria y la educación médica.
 
-Trabajo con apoyo de inteligencia artificial para convertir esas necesidades en prototipos que se puedan probar. Mi aporte reúne la definición del problema, el criterio clínico, las decisiones de diseño y la revisión de lo que se construye.
+Trabajo con apoyo de inteligencia artificial. Defino el problema, diseño el recorrido de quien va a usar la herramienta y reviso el resultado con casos concretos. Aquí comparto lo que se puede probar y lo que falta evaluar.
 
-## Proyectos destacados
+## En atención primaria
 
 ### Libro PADDS
 
-Antes de salir a terreno, el equipo de atención primaria asigna los pacientes a cada profesional y ordena las visitas del día. En **Mi ruta**, cada profesional ve en el celular a quién le toca visitar y puede abrir la visita para consultar el domicilio y el motivo de la atención. También puede dejar un encargo para que el equipo le dé seguimiento. En noviembre de 2026 probamos ese relevo con una curación ficticia.
+Antes de salir, el equipo asigna y ordena las visitas domiciliarias. En **Mi ruta**, cada profesional consulta el domicilio y el motivo de la atención desde el celular. Si queda una tarea para otra persona, puede asignarla y seguir su avance.
 
-<img src="https://raw.githubusercontent.com/pabloagar/libro-padds-ficha/main/capturas/mi-ruta-celular.png" alt="Mi ruta en el celular con dos visitas ficticias y el domicilio de la primera paciente a la vista" width="265">
+<img src="https://raw.githubusercontent.com/pabloagar/libro-padds-ficha/main/capturas/mi-ruta-celular.png" alt="Mi ruta en el celular con dos visitas ficticias y el detalle de la primera" width="250">
 
-[Ver cómo se organiza una ruta domiciliaria](https://github.com/pabloagar/libro-padds-ficha)
+En noviembre de 2026 probamos con el equipo cómo pasar una curación ficticia de una persona a otra y seguirla desde el computador.
 
-### dicta
+[Seguir el recorrido de la curación](https://github.com/pabloagar/libro-padds-ficha)
 
-Desarrollé un piloto de dictado radiológico que usa el celular como micrófono. Su laboratorio permite comparar qué transcribe cada motor al escuchar la misma grabación en español, incluidos los números y los comandos de voz.
+### Plan de cuidados ECICEP
 
-[Explorar el laboratorio de dictado](https://github.com/pabloagar/dictalibre-meta)
+En un control, ¿qué acuerdos le toca revisar a cada profesional? La aplicación abre el plan en Word, muestra los acuerdos por profesión y permite registrar el seguimiento. El equipo recibe el plan actualizado en un nuevo Word.
 
-### Biblioteca Digital de Salud Ambiental de Chile
+En la portada, elige **Ver un ejemplo** para seguir un caso ficticio desde enfermería hasta el control médico.
 
-Biblioteca que reúne recursos de salud ambiental, consultas por territorio e información sobre calidad del aire en Chile. El inventario editorial de septiembre de 2026 registró 525 fichas públicas.
-
-[Explorar la biblioteca](https://github.com/pabloagar/biblioteca-salud-ambiental-web)
+[Abrir la aplicación](https://plan-cuidados-ecicep.pages.dev/) · [Consultar el código y las pruebas](https://github.com/pabloagar/plan-cuidados-ecicep-publico)
 
 ### Analizador Institucional SAPU
 
-Herramienta sin conexión para revisar turnos de urgencia en atención primaria y preparar informes. La ficha sigue una guardia que cruza de un mes al siguiente. La evaluación técnica documentó 17 casos del motor de horas con datos sintéticos.
+Una guardia empieza en marzo y termina en abril. ¿Cuántas horas corresponden a cada mes? La ficha muestra cómo revisar el cálculo sin conexión. La evaluación técnica de la versión 18 cubrió 17 casos del motor de horas con datos sintéticos.
 
-[Ver el ejemplo de turnos](https://github.com/pabloagar/analizador-sapu-ficha)
+[Ver el turno paso a paso](https://github.com/pabloagar/analizador-sapu-ficha)
 
-### Mi ruta SOCHIRADI
+## Salud ambiental e investigación
 
-Agenda y mapa no oficiales del Congreso Chileno de Radiología 2026. Permite explorar el programa, elegir actividades, detectar conflictos y conservar una ruta personal en el navegador.
+**[Biblioteca Digital de Salud Ambiental de Chile](https://biblioteca-salud-ambiental-web.pablo-aguirre-araya.workers.dev/)** · La edición para el Colegio Médico de Chile reúne 178 fichas, casos territoriales y datos de PM2,5 en capitales regionales. [Consultar las fuentes y cómo citar](https://github.com/pabloagar/biblioteca-salud-ambiental-web)
 
-**Estado:** aplicación publicada, con uso registrado durante el congreso. Cloudflare Web Analytics muestra aproximadamente 140 visitas y 1.200 páginas vistas el 9 y 10 de octubre de 2026, con bots excluidos. Son estimaciones de tráfico, no personas únicas; incluyen navegación interna de la app.
+**[IntraSight-ESI](https://github.com/pabloagar/triagegeist_competition)** · Investigué diferencias de riesgo dentro de una misma categoría de triaje con datos públicos de NHAMCS. Reservé un año posterior para la evaluación retrospectiva. NHAMCS registra categorías IMMEDR y no permite confirmar una asignación ESI. Falta validación clínica externa y prospectiva. [Ver el notebook en Kaggle](https://www.kaggle.com/code/pabloaguirrearaya/intrasight-esi-v2)
 
-[Explorar la agenda](https://mi-ruta-sochiradi.pablo-aguirre-araya.workers.dev/) · [Ver el repositorio](https://github.com/pabloagar/mi-ruta-sochiradi)
+## Dictado y diseño de interfaces
 
-### IntraSight-ESI
+**dicta** es un piloto de dictado radiológico que usa el celular como micrófono. En el laboratorio comparo qué hacen distintos motores con los números y comandos de una misma grabación en español.
 
-Proyecto de investigación retrospectiva con aprendizaje automático sobre diferencias de riesgo dentro de una misma categoría de triaje de urgencias, utilizando datos públicos NHAMCS. Desarrollado para la competencia Triagegeist, con auditoría de datos sintéticos, controles de fuga de información y una muestra de un año posterior reservada para evaluación.
+En **[Lightweave](https://github.com/pabloagar/lightweave)** documento cómo diseño estas interfaces. El ejemplo público muestra la revisión del texto, una parte del flujo de dictado. Elige **Volver a grabar** y luego **Probar con un ejemplo** para explorarlo sin micrófono.
 
-**Estado:** código y notebook de investigación públicos; sin validación clínica externa ni prospectiva. NHAMCS registra categorías IMMEDR, no asignaciones ESI confirmadas.
+[Probar la pantalla de revisión](https://pabloagar.github.io/lightweave/ejemplos/revision-dictado/)
 
-[Ver el proyecto de investigación](https://github.com/pabloagar/triagegeist_competition) · [Explorar el notebook](https://www.kaggle.com/code/pabloaguirrearaya/intrasight-esi-v2)
+## Otras herramientas que puedes explorar
 
-## Otras demos
-
-### Paciente Cinco
-
-Prototipo de entrenamiento educativo con casos clínicos breves, decisiones y retroalimentación. Explora una forma de practicar el razonamiento clínico en sesiones de alrededor de cinco minutos, a ritmo del usuario.
-
-**Estado:** beta jugable; contenido de demostración pendiente de revisión clínica.
-
-[Jugar la demo](https://paciente-cinco-demo.pablo-aguirre.chatgpt.site)
-
-### Mapa cervical
-
-Editor gráfico para documentar hallazgos sobre un esquema anatómico cervical. Permite dibujar, añadir texto y flechas, editar las anotaciones, guardar un archivo editable e imprimir una hoja A4.
-
-**Estado:** prototipo funcional de documentación gráfica, pendiente de validación en el flujo de trabajo clínico.
-
-[Explorar el editor](https://mapa-cervical-salvador.pablo-aguirre.chatgpt.site)
+| Proyecto | Qué puedes hacer | Alcance |
+| --- | --- | --- |
+| [Paciente Cinco](https://paciente-cinco-demo.pablo-aguirre.chatgpt.site) | Tomar decisiones en un caso de unos cinco minutos y recibir retroalimentación. | [Beta educativa](https://github.com/pabloagar/paciente-cinco) con contenido pendiente de revisión clínica. |
+| [Mapa cervical](https://mapa-cervical-salvador.pablo-aguirre.chatgpt.site) | Anotar un esquema anatómico, guardar el dibujo editable e imprimirlo en A4. | [Prototipo](https://github.com/pabloagar/mapa-cervical) pendiente de evaluación en el flujo clínico. |
+| [Mi ruta SOCHIRADI](https://mi-ruta-sochiradi.pablo-aguirre-araya.workers.dev/) | Armar un itinerario y detectar choques de horario. | [Agenda no oficial](https://github.com/pabloagar/mi-ruta-sochiradi) del Congreso Chileno de Radiología 2026. Se estimaron unas 140 visitas el 9 y 10 de octubre. |
+| [EMDR Prisma](https://github.com/pabloagar/emdr-prisma) | Explorar controles visuales y de audio y la sincronización entre dos pantallas. | Prototipo técnico de estimulación bilateral. |
+| [A la par](https://pabloagar.github.io/a-la-par/) | Preparar una rutina, registrar series y compartir el reloj con un grupo. | [Aplicación móvil web](https://github.com/pabloagar/a-la-par) con historial local. |
 
 ## Cómo trabajo
 
-Parto de una necesidad concreta, preparo una primera experiencia y reviso tanto su funcionamiento como sus límites. Distingo las pruebas del software de la validación clínica o educativa, y documento lo que todavía falta comprobar.
+Una prueba del software puede mostrar que un documento conserva sus datos al volver a abrirlo. Para saber si el equipo entiende mejor el plan, hay que observar cómo lo usa. Me interesa colaborar con personas de salud, educación, diseño y tecnología para evaluar ambas cosas.
 
-Me interesa conversar con profesionales de salud, educación, diseño y tecnología que quieran probar estas herramientas o colaborar en su evaluación.
-
-[Contacto por correo](mailto:pablo.aguirre.araya@gmail.com)
+[Escríbeme](mailto:pablo.aguirre.araya@gmail.com)
